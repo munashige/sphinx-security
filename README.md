@@ -10,7 +10,7 @@ An extension for the Sphinx documentation engine to protect  content with a pass
   extensions = [
     # ... other extensions ...
     'password_protection'
-3. Make sure that sys path are also enabled in `conf.py`:
+3. Make sure that sys and os are imported and sys path is enabled enabled in `conf.py`:
 
 ```
 import os
